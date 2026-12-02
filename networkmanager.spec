@@ -34,10 +34,10 @@
 Name:		networkmanager
 Summary:	Network connection manager and user applications
 Version:	1.58.1
-Release:	5
+Release:	6
 Group:		System/Base
 License:	GPLv2+
-Url:		https://www.gnome.org/projects/NetworkManager/
+Url:		https://wiki.gnome.org/Projects/NetworkManager
 #Source0:	https://download.gnome.org/sources/NetworkManager/%{url_ver}/%{rname}-%{version}.tar.xz
 Source0:    https://gitlab.freedesktop.org/NetworkManager/NetworkManager/-/archive/%{version}/NetworkManager-%{version}.tar.bz2    
 Source1:	NetworkManager.conf
